@@ -449,7 +449,43 @@
       {
         "keysym": "NONUS_BSLASH",
 	"label": "Non-US \\"
-      }
+      },
+		{
+			"keysym": "DOUBLE_QUOTE",
+			"label": "\""
+		},
+		{
+			"keysym": "LEFT_CURLY_BRACE",
+			"label": "{"
+		},
+		{
+			"keysym": "RIGHT_CURLY_BRACE",
+			"label": "}"
+		},
+		{
+			"keysym": "LEFT_PAREN",
+			"label": "("
+		},
+		{
+			"keysym": "RIGHT_PAREN",
+			"label": ")"
+		},
+		{
+			"keysym": "UNDERSCORE",
+			"label": "_"
+		},
+		{
+			"keysym": "HASH",
+			"label": "#"
+		},
+		{
+			"keysym": "PIPE",
+			"label": "|"
+		},
+		{
+			"keysym": "ASTERISK",
+			"label": "*"
+		}
     ]
   },
   {
