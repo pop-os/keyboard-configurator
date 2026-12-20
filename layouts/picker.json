@@ -444,48 +444,48 @@
       },
       {
         "keysym": "NONUS_HASH",
-	"label": "Non-US #"
+        "label": "Non-US #"
       },
       {
         "keysym": "NONUS_BSLASH",
-	"label": "Non-US \\"
+        "label": "Non-US \\"
       },
-		{
-			"keysym": "DOUBLE_QUOTE",
-			"label": "\""
-		},
-		{
-			"keysym": "LEFT_CURLY_BRACE",
-			"label": "{"
-		},
-		{
-			"keysym": "RIGHT_CURLY_BRACE",
-			"label": "}"
-		},
-		{
-			"keysym": "LEFT_PAREN",
-			"label": "("
-		},
-		{
-			"keysym": "RIGHT_PAREN",
-			"label": ")"
-		},
-		{
-			"keysym": "UNDERSCORE",
-			"label": "_"
-		},
-		{
-			"keysym": "HASH",
-			"label": "#"
-		},
-		{
-			"keysym": "PIPE",
-			"label": "|"
-		},
-		{
-			"keysym": "ASTERISK",
-			"label": "*"
-		}
+      {
+        "keysym": "DOUBLE_QUOTE",
+        "label": "\""
+      },
+      {
+        "keysym": "LEFT_CURLY_BRACE",
+        "label": "{"
+      },
+      {
+        "keysym": "RIGHT_CURLY_BRACE",
+        "label": "}"
+      },
+      {
+        "keysym": "LEFT_PAREN",
+        "label": "("
+      },
+      {
+        "keysym": "RIGHT_PAREN",
+        "label": ")"
+      },
+      {
+        "keysym": "UNDERSCORE",
+        "label": "_"
+      },
+      {
+        "keysym": "HASH",
+        "label": "#"
+      },
+      {
+        "keysym": "PIPE",
+        "label": "|"
+      },
+      {
+        "keysym": "ASTERISK",
+        "label": "*"
+      }
     ]
   },
   {
@@ -643,35 +643,35 @@
     "keys": [
       {
         "keysym": "LAYER_ACCESS_1",
-        "label": "Access Layer\u00a01"
+        "label": "Access Layer 1"
       },
       {
         "keysym": "FN",
-        "label": "Access Layer\u00a02"
+        "label": "Access Layer 2"
       },
       {
         "keysym": "LAYER_ACCESS_3",
-        "label": "Access Layer\u00a03"
+        "label": "Access Layer 3"
       },
       {
         "keysym": "LAYER_ACCESS_4",
-        "label": "Access Layer\u00a04"
+        "label": "Access Layer 4"
       },
       {
         "keysym": "LAYER_SWITCH_1",
-        "label": "Switch to\nLayer\u00a01"
+        "label": "Switch to\nLayer 1"
       },
       {
         "keysym": "LAYER_SWITCH_2",
-        "label": "Switch to\nLayer\u00a02"
+        "label": "Switch to\nLayer 2"
       },
       {
         "keysym": "LAYER_SWITCH_3",
-        "label": "Switch to\nLayer\u00a03"
+        "label": "Switch to\nLayer 3"
       },
       {
         "keysym": "LAYER_SWITCH_4",
-        "label": "Switch to\nLayer\u00a04"
+        "label": "Switch to\nLayer 4"
       },
       {
         "keysym": "FNLOCK",
